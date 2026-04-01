@@ -1,0 +1,19 @@
+Šta se testira?
+Šta želimo da dokažemo testom?
+Koje vrednosti prosleđujemo formi da bismo to testirali?
+
+TEST 1:
+1. Testiranje dodavanja teksta u listu Selected Artists
+2. Očekujemo da se izvođač upiše u listu Selected Artists.
+3. Selektovan je izvođač u listi sa predloženim izvođačima. Klik na dugme Add. 
+
+TEST 2:
+1. Ispis teksta prilikom odabira izvođača iz liste ponuđenih izvođača
+2. Očekujemo da se tekst ispiše u textbox Artists Concerts
+3. Klik na odabranog izvođača
+
+TEST 3:
+1. Testiranje tačnosti formata teksta u textbox-u Trip itinerary
+2. Očekujemo da se ispiše tekst u unapred određenom formatu.
+3. Selektovan je izvođač u listi sa predloženim izvođačima. Klik na dugme Add. 
+
